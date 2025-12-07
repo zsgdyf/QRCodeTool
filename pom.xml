@@ -8,6 +8,22 @@
     <artifactId>QRCodeTool</artifactId>
     <version>1.0-SNAPSHOT</version>
 
+    <dependencies>
+        <!-- ZXing 核心库 -->
+        <dependency>
+            <groupId>com.google.zxing</groupId>
+            <artifactId>core</artifactId>
+            <version>3.5.2</version> <!-- 使用最新版本 -->
+        </dependency>
+
+        <!-- ZXing 用于生成图片的扩展库 -->
+        <dependency>
+            <groupId>com.google.zxing</groupId>
+            <artifactId>javase</artifactId>
+            <version>3.5.2</version> <!-- 使用最新版本 -->
+        </dependency>
+    </dependencies>
+
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
